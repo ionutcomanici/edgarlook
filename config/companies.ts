@@ -30,6 +30,8 @@ export const COMPANIES: string[] = [
 export const PUBLISHED: string[] = [
   "aapl", "msft", "amgn", "avgo", "crm", "csco", "txn", "amzn",
   "intu", "snps", "cdns", "wday", "mchp", "on", "expe", "ccl", "lin", "vmc", "mlm", "otis", "ctas", "fast", "gww", "mo", "stz", "kr", "oke", "chd",
+  // 15 added 5 December 2026 after LongTermDebtNoncurrent + LongTermDebtCurrent was verified on META.
+  "meta", "amd", "wmt", "cost", "amat", "adi", "ftnt", "abt", "vrtx", "idxx", "iqv", "cnc", "hwm", "carr", "kdp",
 ];
 
 // Route segments a ticker may never take.

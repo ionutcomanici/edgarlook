@@ -1,7 +1,12 @@
 // Tickers on which a human checked the (input, tag) value against the filing.
 // A pair verified on one ticker counts for every ticker.
 export const VERIFIED: Record<string, Record<string, string[]>> = {
-  debt: { LongTermDebt: ["aapl"] },
+  debt: {
+    LongTermDebt: ["aapl"],
+    // META 10-Q, 22 Oct 2026, Note on debt: "Long-term debt, non-current 80,922" and "Less: Long-term debt, current (2,747)".
+    LongTermDebtNoncurrent: ["meta"],
+    LongTermDebtCurrent: ["meta"],
+  },
   currentDebt: { LongTermDebtCurrent: ["aapl"] },
   operatingIncome: { OperatingIncomeLoss: ["aapl"] },
   revenue: { RevenueFromContractWithCustomerExcludingAssessedTax: ["aapl"] },
