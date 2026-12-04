@@ -32,6 +32,8 @@ export const PUBLISHED: string[] = [
   "intu", "snps", "cdns", "wday", "mchp", "on", "expe", "ccl", "lin", "vmc", "mlm", "otis", "ctas", "fast", "gww", "mo", "stz", "kr", "oke", "chd",
   // 15 added 5 December 2026 after LongTermDebtNoncurrent + LongTermDebtCurrent was verified on META.
   "meta", "amd", "wmt", "cost", "amat", "adi", "ftnt", "abt", "vrtx", "idxx", "iqv", "cnc", "hwm", "carr", "kdp",
+  // 13 added 5 December 2026 after Revenues was verified on NVDA.
+  "nvda", "dis", "googl", "qcom", "lmt", "keys", "hpq", "hpe", "chtr", "bkng", "elv", "noc", "tdg",
 ];
 
 // Route segments a ticker may never take.

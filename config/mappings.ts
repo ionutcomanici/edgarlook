@@ -9,7 +9,11 @@ export const VERIFIED: Record<string, Record<string, string[]>> = {
   },
   currentDebt: { LongTermDebtCurrent: ["aapl"] },
   operatingIncome: { OperatingIncomeLoss: ["aapl"] },
-  revenue: { RevenueFromContractWithCustomerExcludingAssessedTax: ["aapl"] },
+  revenue: {
+    RevenueFromContractWithCustomerExcludingAssessedTax: ["aapl"],
+    // NVDA 10-Q, 26 Aug 2026, Statements of Income: "Revenue", six months 177,837 (2026) and 90,805 (2025).
+    Revenues: ["nvda"],
+  },
   ocf: { NetCashProvidedByUsedInOperatingActivities: ["aapl"] },
   cash: { CashAndCashEquivalentsAtCarryingValue: ["aapl"] },
   maturities: {
