@@ -65,3 +65,10 @@ The spec allowed five composites; the decisions above need more. Current set, al
 - Product page hero background is given as `#FAFAFA`; the surface token is `#F5F3F0`. Building will use the token unless the author says otherwise.
 - The header's "Create a free alert" links to /pricing, while the alert form lives on /products/alerts and company pages.
 - Built before this update and now out of line with it: the current /pricing (history listed under Free, no waitlist form), /methodology (one page), the header (anchor link /#companies, no Products menu or Search button) and the footer (three columns).
+
+## Open source, no paid plan (5 December 2026)
+- The paid plan is removed. /pricing redirects (308) to /open-source, which links the public repository (MIT licence) and Ko-fi for voluntary support of running costs. Support changes nothing on the site.
+- Header: Methodology, Open source; "Create a free alert" goes to /products/alerts#alert-form. Footer: "Filing alerts" and "Open source and support".
+- `pro_waitlist` is no longer accepted by /api/capture; the enum value stays in the database for existing rows.
+- This supersedes the open decision on history and everything about Pro in the specification: all history is free because nothing is paid.
+- `data/companies.json` is generated, not committed to the public repository (`.gitignore`); deployments still include it.
