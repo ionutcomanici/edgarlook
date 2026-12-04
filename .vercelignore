@@ -1,0 +1,6 @@
+.env*
+!.env.example
+scripts/out
+.next
+node_modules
+.claude

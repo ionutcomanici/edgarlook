@@ -1,26 +1,18 @@
 @import "tailwindcss";
+@config "../tailwind.config.ts";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
+/* Font and base accessibility only. Tokens live in tailwind.config.ts. */
+@layer base {
+  html { font-feature-settings: "tnum" 1; }
+  /* Default font smoothing: grayscale "antialiased" renders every weight one step lighter on macOS. */
+  body { @apply bg-background text-foreground font-sans; }
+  * { @apply border-border; }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
+  /* One focus state for every interactive element: 2 px accent outline, 2 px gap. Keyboard only. */
+  :focus-visible { @apply outline-2 outline-offset-2 outline-accent-solid; }
+  :focus:not(:focus-visible) { outline: none; }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { transition-duration: 0.01ms !important; animation-duration: 0.01ms !important; scroll-behavior: auto !important; }
   }
-}
-
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
 }
