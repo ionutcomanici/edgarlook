@@ -17,7 +17,8 @@ export function CompanySearch({ entries }: { entries: SearchEntry[] }) {
   const miss = query.length > 0 && matches.length === 0 && /^[a-z.\-]{1,10}$/.test(query);
 
   return (
-    <Command shouldFilter={false} label="Search companies" className="border border-input bg-card">
+    // Icon on the right: the input wrapper's row is reversed, and the icon's left margin replaces its right one.
+    <Command shouldFilter={false} label="Search companies" className="border border-input bg-card text-left [&_[cmdk-input-wrapper]]:flex-row-reverse [&_[cmdk-input-wrapper]_svg]:ml-2 [&_[cmdk-input-wrapper]_svg]:mr-0">
       <CommandInput
         value={q}
         onValueChange={setQ}
